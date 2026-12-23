@@ -47,7 +47,6 @@ package body A0B.Awaits is
       end if;
 
       Ada.Synchronous_Task_Control.Suspend_Until_True (Self.Barrier);
-      Ada.Synchronous_Task_Control.Set_False (Self.Barrier);
    end Suspend_Until_Callback;
 
 end A0B.Awaits;
